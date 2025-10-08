@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+header, main{
+    border: 1px dotted black;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+}
+
+main {
+   margin-top: 30px;
+}
+
+h1{
+    color: orangered;
+}
+
+h3{
+    color: orangered;
+}
+
+span{
+}
+
+.info1{
+    color: black;
+;
+
+}
+
+span{
+}
+
+.info2{
+    color: orangered;
+}
+
+
+h2{
+    color: orangered;
+}
+
+ul, ol{
+    padding-left: 20px;
+}
